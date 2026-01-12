@@ -1,0 +1,162 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #f7f7f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  font-family: 'Anuphan';
+}
+header img {
+  width: 250px;
+}
+footer img {
+  width: 100%;
+}
+#content {
+  width: 100%;
+  max-width: 420px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 60px; /* เผื่อ header */
+  padding-bottom: 60px; /* เผื่อ footer */
+  box-sizing: border-box;
+}
+
+.box {
+  width: 90%;
+  max-width: 420px;
+  background: transparent;
+  padding: 28px;
+
+  text-align: center;
+}
+.box h1 {
+  color: #000;
+  font-family: 'Futura10oTHA', sans-serif;
+  font-weight: 300;
+}
+.btnlong {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  background: red;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#mobile-frame {
+  width: 100%;
+  height: 100%; /* ให้สูงตาม content */
+  max-width: 420px; /* ความกว้างคงที่ */
+  /* background-image: linear-gradient(to right, red, yellow); */
+  background-image: url(image/bg.jpg);
+  background-position: center center;
+  background-size: cover;
+  border-radius: 24px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  padding: 28px 24px;
+  box-sizing: border-box;
+  border: 1px solid #eee;
+
+  /* ทำให้ card อยู่กึ่งกลางแนวตั้ง */
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #4f1c59;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+label {
+  font-size: 15px;
+  font-weight: 500;
+  text-align: left;
+  display: block;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 13px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 14px;
+  margin-bottom: 18px;
+  font-family: inherit;
+  background: #fff;
+  color: #333;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  font-size: 17px;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  font-family: inherit;
+  background: #4f1c59;
+  color: white;
+  margin-top: 10px;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#question-box {
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 24px;
+  line-height: 1.5;
+  color: #222;
+  padding: 0 6px;
+  min-height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#quiz {
+  display: none;
+  width: 400px;
+}
+#result {
+  display: none;
+}
+.share-btn {
+  width: auto;
+  padding: 10px 16px;
+  font-size: 14px;
+  border: 1px solid #ddd;
+  background: white;
+  color: #333;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+.share-btn:hover {
+  background: #f2f2f2;
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js"></script>
+    <title>คลินิกกลิ่น</title>
+  </head>
+  <body>
+    <div id="include-header"></div>
+    <div id="content">
+      <div id="mobile-frame">
+        <div id="form">
+          <h2>🔥 แบบประเมิน Burnout MMT</h2>
+
+          <label>ชื่อ</label>
+          <input id="user_name" type="text" placeholder="กรอกชื่อของคุณ" />
+
+          <label>อายุ</label>
+          <input id="user_age" type="number" placeholder="กรอกอายุ" />
+
+          <label>อาชีพ</label>
+          <input id="user_job" type="text" placeholder="กรอกอาชีพ" />
+
+          <label>สถานะ</label>
+          <select id="user_status">
+            <option value="โสด">โสด</option>
+            <option value="สมรส">สมรส</option>
+            <option value="หย่าร้าง">หย่าร้าง</option>
+          </select>
+
+          <button class="btn-start" onclick="start()">เริ่มทำแบบสอบถาม</button>
+        </div>
+
+        <div id="quiz">
+          <div class="progress-container"><div id="bar"></div></div>
+          <div class="progress" id="progress"></div>
+          <div id="question-box"></div>
+          <div style="display: flex; gap: 12px">
+            <button class="btn-yes" id="yesBtn" onclick="collect(2)">
+              ใช่
+            </button>
+            <button class="btn-no" id="noBtn" onclick="collect(1)">
+              ไม่ใช่
+            </button>
+          </div>
+        </div>
+
+        <div id="result">
+          <h2>📊 สรุปผล</h2>
+          <div class="result-box">
+            <div id="score"></div>
+            <div id="level"></div>
+            <div id="category"></div>
+            <div id="smell"></div>
+            <div id="description"></div>
+          </div>
+          <div
+            style="
+              display: flex;
+              justify-content: center;
+              gap: 14px;
+              margin-top: 20px;
+            "
+          >
+            <button onclick="shareFB()" class="share-btn">Facebook</button>
+            <button onclick="shareLine()" class="share-btn">Line</button>
+            <button onclick="shareX()" class="share-btn">X</button>
+            <button onclick="shareIG()" class="share-btn">IG</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+    <div id="include-footer"></div>
+  </body>
+</html>
